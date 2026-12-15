@@ -1,4 +1,4 @@
-# Llama4Delphi (`Yutani.AI.Llama`)
+# Llama4Delphi (`Yutani.AI.Llama`) v1.0
 
 Zero-dependency, thread-safe Win64 Delphi wrapper for **llama.cpp** (`llama.dll` + `ggml`), enabling fast local `.gguf` LLM inference directly in-process — without Python, Ollama, LM Studio, or external HTTP servers. (or in other words... now i can run a little ai for chaos on my ryzen4500u :D)
             
